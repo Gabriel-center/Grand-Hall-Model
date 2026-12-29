@@ -20,4 +20,6 @@ Rough shapes exist for the whole building. These parts are done in detail:
 - Facade, entrance, ramp and stairs
 - Car park, covered walkway, road gate, rear yard, plants and trees
 
+Foyer, toilets, kitchen, Sala Montreal, courtyard and the yard storage still have simple shapes.
+
 The houses in the distance are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
