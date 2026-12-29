@@ -8,3 +8,11 @@
 3. If Blender asks, choose **Allow Execution**: the "Grand Hall" tab (press N in the 3D view) needs it.
 
 The photos and videos of the place are not in here.
+
+## What is finished
+Rough shapes exist for the whole building. These parts are done in detail:
+- Housemix
+- Dressing room and its toilet
+- West end outside: stair, condenser gallery, low annex, generator
+
+Everything can be switched on, off or adjusted in the "Grand Hall" tab.
