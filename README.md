@@ -14,5 +14,8 @@ Rough shapes exist for the whole building. These parts are done in detail:
 - Housemix
 - Dressing room and its toilet
 - West end outside: stair, condenser gallery, low annex, generator
+- All roofs with their machines, water tank and pipes
+- Facade, entrance, ramp and stairs
+- Car park, covered walkway, road gate, rear yard, plants and trees
 
-Everything can be switched on, off or adjusted in the "Grand Hall" tab.
+The houses in the distance are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
