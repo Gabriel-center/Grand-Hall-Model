@@ -12,6 +12,7 @@ The photos and videos of the place are not in here.
 ## What is finished
 Rough shapes exist for the whole building. These parts are done in detail:
 - Housemix
+- Sala California: floor, wood panels, columns, power box, floor boxes, switches, exit signs, fire corner
 - Dressing room and its toilet
 - West end outside: stair, condenser gallery, low annex, generator
 - All roofs with their machines, water tank and pipes
