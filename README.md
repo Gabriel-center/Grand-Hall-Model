@@ -20,6 +20,6 @@ The whole building is now done in detail:
 - All roofs with their machines, water tank and pipes
 - Facade, entrance, ramp and stairs
 - Car park, covered walkway, road gate, rear yard, plants and trees
-- Foyer, toilets, kitchen, Sala Montreal, courtyard and the storage yard (new, still being checked and touched up)
+- Foyer, toilets, kitchen, Sala Montreal, courtyard and the storage yard
 
 The houses in the distance are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
