@@ -10,7 +10,7 @@
 The photos and videos of the place are not in here.
 
 ## What is finished
-Rough shapes exist for the whole building. These parts are done in detail:
+The whole building is now done in detail:
 - Housemix
 - Event gear: moving heads, COB front lights, PARs, strobes, light pipes, speakers, cable covers, and the back of the LED wall with frames, weights and leads
 - Sala California: floor, wood panels, columns, power box, floor boxes, switches, exit signs, fire corner
@@ -20,7 +20,6 @@ Rough shapes exist for the whole building. These parts are done in detail:
 - All roofs with their machines, water tank and pipes
 - Facade, entrance, ramp and stairs
 - Car park, covered walkway, road gate, rear yard, plants and trees
-
-Foyer, toilets, kitchen, Sala Montreal, courtyard and the yard storage still have simple shapes.
+- Foyer, toilets, kitchen, Sala Montreal, courtyard and the storage yard (new, still being checked and touched up)
 
 The houses in the distance are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
