@@ -12,6 +12,7 @@ The photos and videos of the place are not in here.
 ## What is finished
 Rough shapes exist for the whole building. These parts are done in detail:
 - Housemix
+- Event gear: moving heads, COB front lights, PARs, strobes, light pipes, speakers, cable covers, and the back of the LED wall with frames, weights and leads
 - Sala California: floor, wood panels, columns, power box, floor boxes, switches, exit signs, fire corner
 - Dressing room and its toilet
 - Mezzanine, storage below it, stairs and landing
