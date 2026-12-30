@@ -1,6 +1,6 @@
 # Grand Hall – Blender model
 
-`GrandHall.blend` is the newest working version of the model. Keep the `textures` folder beside it.
+`GrandHall.blend` is the newest version of the model: **version 12** (30 Dec 2026). Keep the `textures` folder beside it.
 
 **On another computer**
 1. Green button **Code**, then **Download ZIP** (or `git clone`), and unpack it.
@@ -21,5 +21,6 @@ The whole building is now done in detail:
 - Facade, entrance, ramp and stairs
 - Car park, covered walkway, road gate, rear yard, plants and trees
 - Foyer, toilets, kitchen, Sala Montreal, courtyard and the storage yard
+- Front of the hotel next door, as seen across the car park and in the mirror glass
 
-The houses in the distance are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
+The houses in the distance and the blocks behind the hotel front are invented. Everything can be switched on, off or adjusted in the "Grand Hall" tab.
