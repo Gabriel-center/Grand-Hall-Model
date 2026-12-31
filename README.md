@@ -1,6 +1,6 @@
 # Grand Hall – Blender model
 
-`GrandHall.blend` is the newest version of the model: **version 13** (30 Dec 2026). Keep the `textures` folder beside it.
+`GrandHall.blend` is the newest version of the model: **version 14** (30 Dec 2026). Keep the `textures` folder beside it.
 
 **On another computer**
 1. Green button **Code**, then **Download ZIP** (or `git clone`), and unpack it.
@@ -22,6 +22,10 @@ The whole building is now done in detail:
 - Car park, covered walkway, road gate, rear yard, plants and trees
 - Foyer, toilets, kitchen, Sala Montreal, courtyard and the storage yard
 - Front of the hotel next door, as seen across the car park and in the mirror glass
+
+## New in version 14
+- Placement measured again from the reference footage: weights of the LED wall, the whole housemix, the roof machines, pipes and hoses, the loudspeakers and wall lamps of the foyer.
+- More areas follow one after the other.
 
 ## New in version 13
 - The move arrows sit on the object you click.
